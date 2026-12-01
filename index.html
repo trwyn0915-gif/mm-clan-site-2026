@@ -713,6 +713,28 @@ a:focus:not(:focus-visible),
 #home .choice-arrow{display:block!important;visibility:visible!important;opacity:1!important;flex:0 0 auto!important;color:#319fa2!important}
 #home .choice-icon img{display:block!important;visibility:visible!important;opacity:1!important;object-fit:contain!important}
 @media(max-width:480px){#home .choice-icon{width:70px!important;height:70px!important;flex-basis:70px!important}}
+
+/* MM_TOOL_ICONS_SIZE_V33 — enlarge the three utility illustrations without changing the 3-column layout */
+#home .tool-card-icon{
+  width:clamp(88px,24vw,112px)!important;
+  height:clamp(88px,24vw,112px)!important;
+  flex:0 0 clamp(88px,24vw,112px)!important;
+  background-size:300% 100%!important;
+}
+#home .tool-card{gap:11px!important}
+@media(min-width:700px){
+  #home .tool-card-icon{
+    width:120px!important;height:120px!important;flex-basis:120px!important;
+  }
+}
+@media(max-height:700px){
+  #home .tool-card-icon{
+    width:clamp(80px,21vw,98px)!important;
+    height:clamp(80px,21vw,98px)!important;
+    flex-basis:clamp(80px,21vw,98px)!important;
+  }
+}
+
 </style>
 </head>
 <body>
