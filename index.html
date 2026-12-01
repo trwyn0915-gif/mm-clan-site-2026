@@ -881,6 +881,42 @@ a:focus:not(:focus-visible),
   outline-offset:3px;
 }
 
+
+/* MM_TOOL_CARDS_COMPACT_WHITE_V42 — compact white cards without forced tall rows */
+#home .tools-grid{
+  grid-auto-rows:auto!important;
+  align-items:stretch!important;
+}
+#home .tool-card{
+  box-sizing:border-box!important;
+  width:100%!important;
+  height:auto!important;
+  min-height:150px!important;
+  max-height:none!important;
+  aspect-ratio:auto!important;
+  padding:8px 5px!important;
+  border:1px solid #dce8ef!important;
+  border-radius:18px!important;
+  background:#fff!important;
+  box-shadow:0 5px 14px #183d570d!important;
+  gap:8px!important;
+  justify-content:center!important;
+}
+#home .tool-card:active{
+  transform:translateY(1px);
+  box-shadow:0 3px 10px #183d5718!important;
+}
+#home .tool-card:focus-visible{
+  outline:3px solid #75b9e8!important;
+  outline-offset:3px;
+}
+@media(min-width:700px){
+  #home .tool-card{min-height:154px!important;padding:10px 8px!important}
+}
+@media(max-height:700px){
+  #home .tool-card{min-height:140px!important;padding:7px 4px!important}
+}
+
 </style>
 </head>
 <body>
