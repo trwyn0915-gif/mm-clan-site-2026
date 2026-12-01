@@ -691,6 +691,20 @@ a:focus:not(:focus-visible),
   #home .tool-card-title{font-size:10px}
 }
 
+
+/* MM service artwork icons */
+#home .choice{min-height:66px}
+#home .choice-icon{width:50px;height:50px;flex:0 0 50px;padding:0;border-radius:12px;background:transparent!important;box-shadow:none;overflow:hidden}
+#home .choice-icon img{display:block;width:100%;height:100%;object-fit:contain;border:0;border-radius:12px}
+#home .choice-icon svg{display:none}
+@media(max-height:700px){
+ #home .choice{min-height:58px;padding:5px 9px}
+ #home .choice-icon{width:44px;height:44px;flex-basis:44px}
+}
+@media(min-width:700px){
+ #home .choice{min-height:76px}
+ #home .choice-icon{width:58px;height:58px;flex-basis:58px}
+}
 </style>
 </head>
 <body>
@@ -712,17 +726,17 @@ a:focus:not(:focus-visible),
       <button class="install-app-button" id="installAppButton" type="button" aria-label="افزودن پنل به میانبر"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m-4-4 4 4 4-4M4 17v3h16v-3"/></svg><span>افزودن پنل به میانبر</span></button>
       <section class="choices" aria-label="انتخاب خدمات">
         <button class="choice" type="button" data-page="clan">
-      <span class="choice-icon"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 5 53 13v16c0 14-8.8 23.8-21 30C19.8 52.8 11 43 11 29V13L32 5Z" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/><path d="m21 31 7 7 15-16" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span class="choice-icon"><img src="./assets/icons/clan-membership.webp" alt="" aria-hidden="true" loading="eager" decoding="async">
       <span class="choice-title">عضویت در کلن انیمال راش MM</span>
       <span class="choice-arrow" aria-hidden="true">‹</span>
     </button>
 <button class="choice" type="button" data-page="chat">
-      <span class="choice-icon"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M9 13a8 8 0 0 1 8-8h30a8 8 0 0 1 8 8v24a8 8 0 0 1-8 8H29L14 57V45a8 8 0 0 1-5-8V13Z" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/><path d="M20 22h24M20 33h17" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg></span>
+      <span class="choice-icon"><img src="./assets/icons/chat-membership.webp" alt="" aria-hidden="true" loading="eager" decoding="async">
       <span class="choice-title">عضویت در گپ روبیکای اتحادیه MM</span>
       <span class="choice-arrow" aria-hidden="true">‹</span>
     </button>
 <button class="choice" type="button" data-page="ads">
-      <span class="choice-icon"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 25v14h12l27 12V13L20 25H8Z" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/><path d="m20 39 6 17h10l-8-14M54 22l5-5M55 32h7M54 42l5 5" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span class="choice-icon"><img src="./assets/icons/ad-reservation.webp" alt="" aria-hidden="true" loading="eager" decoding="async">
       <span class="choice-title">رزرو تبلیغات در چنل اتحادیه MM</span>
       <span class="choice-arrow" aria-hidden="true">‹</span>
     </button>
