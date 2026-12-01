@@ -735,6 +735,20 @@ a:focus:not(:focus-visible),
   }
 }
 
+
+/* MM_TOOL_LABEL_SIZE_V34 — make utility names easier to read on phones and desktop */
+#home .tool-card-title{
+  font-size:clamp(14px,4vw,18px)!important;
+  line-height:1.55!important;
+  font-weight:900!important;
+}
+@media(min-width:700px){
+  #home .tool-card-title{font-size:17px!important}
+}
+@media(max-height:700px){
+  #home .tool-card-title{font-size:14px!important;line-height:1.45!important}
+}
+
 </style>
 </head>
 <body>
