@@ -830,6 +830,38 @@ a:focus:not(:focus-visible),
   #home .tool-card{min-height:140px!important}
 }
 
+
+/* MM_TOOL_CARDS_LAYOUT_AND_ICON_V39 — equal three-column cards with slightly larger artwork */
+#home .tools-grid{
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  grid-auto-rows:190px!important;
+  align-items:stretch!important;
+}
+#home .tool-card{
+  width:100%!important;
+  height:190px!important;
+  min-height:190px!important;
+  max-height:190px!important;
+  aspect-ratio:auto!important;
+  box-sizing:border-box!important;
+  align-self:stretch!important;
+  justify-content:center!important;
+}
+#home .tool-card-icon{
+  width:78px!important;
+  height:78px!important;
+  flex:0 0 78px!important;
+}
+@media(min-width:700px){
+  #home .tools-grid{grid-auto-rows:180px!important}
+  #home .tool-card{height:180px!important;min-height:180px!important;max-height:180px!important}
+  #home .tool-card-icon{width:78px!important;height:78px!important;flex-basis:78px!important}
+}
+@media(max-height:700px){
+  #home .tools-grid{grid-auto-rows:174px!important}
+  #home .tool-card{height:174px!important;min-height:174px!important;max-height:174px!important}
+}
+
 </style>
 </head>
 <body>
