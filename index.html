@@ -627,6 +627,70 @@ a:focus:not(:focus-visible),
 #home .tool-card:nth-child(1) .tool-card-icon{background-position:50% center!important}
 #home .tool-card:nth-child(2) .tool-card-icon{background-position:100% center!important}
 #home .tool-card:nth-child(3) .tool-card-icon{background-position:0% center!important}
+
+/* Samsung-style app grid for MM links — retain the site's light background */
+#home .user-tools h2{
+  margin:0 0 14px;
+  text-align:right;
+  color:#17324b;
+  font-size:clamp(16px,4.2vw,20px);
+  font-weight:900;
+}
+#home .tools-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  justify-items:center;
+  align-items:start;
+  gap:18px 10px;
+}
+#home .tool-card{
+  width:100%;
+  max-width:150px;
+  min-width:0;
+  aspect-ratio:auto;
+  min-height:0;
+  padding:0;
+  border:0!important;
+  border-radius:0;
+  background:transparent!important;
+  box-shadow:none!important;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:flex-start;
+  gap:9px;
+  color:#17324b;
+  text-align:center;
+}
+#home .tool-card-icon{
+  width:clamp(66px,19vw,88px);
+  height:clamp(66px,19vw,88px);
+  border-radius:22%;
+  background:linear-gradient(145deg,#173b5a,#10243d);
+  box-shadow:0 3px 8px rgba(16,36,61,.13);
+}
+#home .tool-card-icon svg{width:58%;height:58%}
+#home .tool-card-title{
+  width:100%;
+  font-size:clamp(10px,3vw,13px);
+  font-weight:900;
+  line-height:1.55;
+  text-align:center;
+}
+@media(min-width:700px){
+  #home .tools-grid{grid-template-columns:repeat(3,minmax(0,150px));gap:26px 34px}
+  #home .tool-card{max-width:150px;gap:11px}
+  #home .tool-card-icon{width:88px;height:88px}
+  #home .tool-card-title{font-size:14px}
+}
+@media(max-height:700px){
+  #home .user-tools h2{margin-bottom:8px;font-size:15px}
+  #home .tools-grid{gap:10px 8px}
+  #home .tool-card{gap:6px}
+  #home .tool-card-icon{width:clamp(58px,16vw,72px);height:clamp(58px,16vw,72px)}
+  #home .tool-card-title{font-size:10px}
+}
+
 </style>
 </head>
 <body>
@@ -676,8 +740,8 @@ a:focus:not(:focus-visible),
           <a class="social-link" href="https://rubika.ir/AnimalRush_MM" target="_blank" rel="noopener noreferrer">چنل روبیکا</a>
         </div>
       </section>
-      <section class="user-tools" aria-label="ابزارهای کاربردی">
-        <h2>ابزارهای کاربردی</h2>
+      <section class="user-tools" aria-label="سایر وب‌سایت‌های اتحادیه MM">
+        <h2>سایر وب‌سایت‌های اتحادیه MM</h2>
         <div class="tools-grid">
           <a class="tool-card" href="https://trwyn0915-gif.github.io/mm-clan/kargbarg/" aria-label="کاربرگ‌ساز آنلاین (دبیران)">
             <span class="tool-card-icon" aria-hidden="true">
