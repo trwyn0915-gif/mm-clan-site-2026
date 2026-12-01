@@ -614,6 +614,19 @@ a:focus:not(:focus-visible),
   #home .tool-card-icon svg{width:35px!important;height:35px!important}
 }
 
+
+/* MM_TOOL_IMAGE_SPRITE_V29: transparent rounded icon art, preserving original three-card order */
+#home .tool-card-icon{
+ background-color:transparent!important;
+ background-image:url('/mm-tool-icons-sprite.webp?v=29')!important;
+ background-size:300% 100%!important;
+ background-repeat:no-repeat!important;
+ border-radius:0!important;
+}
+#home .tool-card-icon svg{display:none!important}
+#home .tool-card:nth-child(1) .tool-card-icon{background-position:50% center!important}
+#home .tool-card:nth-child(2) .tool-card-icon{background-position:100% center!important}
+#home .tool-card:nth-child(3) .tool-card-icon{background-position:0% center!important}
 </style>
 </head>
 <body>
