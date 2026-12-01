@@ -1,4 +1,4 @@
-const CACHE_NAME = "mm-services-shell-v35";
+const CACHE_NAME = "mm-services-shell-v36";
 const CORE = ["./", "./index.html", "./manifest.webmanifest", "./app-icon.svg", "./mm-pwa-icon.svg", "./mm-app-icon.svg", "./mm-app-icon.png", "./assets/icons/clan-membership.webp", "./assets/icons/chat-membership.webp", "./assets/icons/ad-reservation.webp"];
 
 self.addEventListener("install", event => {
