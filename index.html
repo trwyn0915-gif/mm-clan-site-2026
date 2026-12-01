@@ -780,6 +780,35 @@ a:focus:not(:focus-visible),
   #home .tool-card-icon{width:70px!important;height:70px!important;flex-basis:70px!important}
 }
 
+
+
+/* MM_TOOL_CARDS_WHITE_BUTTON_STYLE_V37 — match the white bordered service buttons */
+#home .tool-card{
+  box-sizing:border-box!important;
+  min-height:142px!important;
+  padding:12px 8px!important;
+  border:1px solid #dce8ef!important;
+  border-radius:18px!important;
+  background:#fff!important;
+  box-shadow:0 7px 20px #183d570d!important;
+  cursor:pointer;
+  transition:transform .18s,box-shadow .18s,border-color .18s;
+}
+#home .tool-card:active{
+  transform:translateY(1px);
+  box-shadow:0 3px 10px #183d5718!important;
+}
+#home .tool-card:focus-visible{
+  outline:3px solid #75b9e8!important;
+  outline-offset:3px;
+}
+@media(min-width:700px){
+  #home .tool-card{min-height:154px!important;padding:14px 10px!important}
+}
+@media(max-height:700px){
+  #home .tool-card{min-height:128px!important;padding:9px 6px!important}
+}
+
 </style>
 </head>
 <body>
