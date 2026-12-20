@@ -29,7 +29,8 @@ jobs:
               html=html.replace('./assets/icons/'+name,uri)
           html=re.sub(r"<meta\b[^>]*>",lambda m:"" if "Content-Security-Policy" in m.group(0) else m.group(0),html,flags=re.I)
           html=re.sub(r"<link\b[^>]*>",lambda m:"" if any(k in m.group(0) for k in ("manifest","fonts.googleapis.com","fonts.gstatic.com","favicon","mm-app-icon","app-icon")) else m.group(0),html,flags=re.I)
-          html=re.sub(r"@import[^;]*fonts\.googleapis\.com[^;]*;","",html,flags=re.I)
+          html=re.sub(r"@import[^;]*;","",html,flags=re.I)
+          html=html.replace("fonts.googleapis.com","").replace("fonts.gstatic.com","")
           sw_start=html.find("/* Register the app service worker")
           sw_end=html.find("if ('caches' in window)",sw_start)
           if sw_start>=0 and sw_end>=0: html=html[:sw_start]+html[sw_end:]
