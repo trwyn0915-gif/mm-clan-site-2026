@@ -27,6 +27,8 @@ jobs:
               raw=(root/"assets/icons"/name).read_bytes()
               uri="data:image/webp;base64,"+base64.b64encode(raw).decode("ascii")
               html=html.replace('./assets/icons/'+name,uri)
+          sprite=base64.b64encode((root/"mm-tool-icons-sprite.webp").read_bytes()).decode("ascii")
+          html=html.replace("mm-tool-icons-sprite.webp?v=29","data:image/webp;base64,"+sprite)
           html=re.sub(r"<meta\b[^>]*>",lambda m:"" if "Content-Security-Policy" in m.group(0) else m.group(0),html,flags=re.I)
           html=re.sub(r"<link\b[^>]*>",lambda m:"" if any(k in m.group(0) for k in ("manifest","fonts.googleapis.com","fonts.gstatic.com","favicon","mm-app-icon","app-icon")) else m.group(0),html,flags=re.I)
           html=re.sub(r"@import[^;]*;","",html,flags=re.I)
@@ -54,7 +56,7 @@ jobs:
           assert len(audit.imgs)>=3 and all(x.startswith("data:image/webp;base64,") for x in audit.imgs), "Local icons were not embedded"
           assert 'id="mmClickerToolCard"' in html and 'target:\'#mmClickerToolCard\'' in html, "MM Clicker card/search target missing"
           assert "کلیکِر MM" in html and "کلیکر" in html, "MM Clicker search index missing"
-          assert "./assets/" not in html and "manifest.webmanifest" not in html and "sw.js" not in html, "Local runtime dependency remains"
+          assert "./assets/" not in html and "manifest.webmanifest" not in html and "sw.js" not in html and "mm-tool-icons-sprite.webp" not in html, "Local runtime dependency remains"
           assert "fonts.googleapis.com" not in html and "fonts.gstatic.com" not in html, "Remote font dependency remains"
           assert "navigator.serviceWorker.register" not in html, "Service worker registration remains in file build"
           (out/"README-FA.txt").write_text("پنل خدمات اتحادیه MM — نسخه مستقل ۲۰۲۶\n\nفایل MM-Services-2026.html را با مرورگر باز کنید. برای اجرای پنل به نصب کتابخانه یا سرور محلی نیاز نیست.\n\nبرای باز کردن بازی‌ها، شبکه‌های اجتماعی و لینک‌های بیرونی، اینترنت لازم است. سه بخش خدمات کلن، گپ و تبلیغات داخل خود فایل قرار دارند.\n",encoding="utf-8")
