@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0878f8"/><stop offset=".58" stop-color="#16b8ff"/><stop offset="1" stop-color="#b8efff"/></linearGradient>
+ <radialGradient id="coin" cx="35%" cy="28%"><stop stop-color="#fff68a"/><stop offset=".42" stop-color="#ffc928"/><stop offset="1" stop-color="#e77a00"/></radialGradient>
+ <linearGradient id="rim" x2="0" y2="1"><stop stop-color="#fff2a1"/><stop offset="1" stop-color="#d87500"/></linearGradient>
+ <linearGradient id="cursor" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#d9efff"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3"/></filter>
+</defs>
+<rect width="128" height="128" rx="25" fill="url(#sky)"/>
+<g fill="#fff" opacity=".92">
+ <ellipse cx="17" cy="99" rx="25" ry="12"/><ellipse cx="35" cy="104" rx="24" ry="14"/><ellipse cx="108" cy="101" rx="27" ry="13"/><ellipse cx="91" cy="108" rx="24" ry="12"/>
+ <ellipse cx="18" cy="25" rx="18" ry="8" opacity=".75"/><ellipse cx="31" cy="22" rx="14" ry="10" opacity=".75"/><ellipse cx="105" cy="18" rx="19" ry="9" opacity=".7"/><ellipse cx="91" cy="22" rx="13" ry="8" opacity=".7"/>
+</g>
+<circle cx="54" cy="59" r="39" fill="#0752a7" opacity=".35" filter="url(#shadow)"/>
+<circle cx="51" cy="56" r="39" fill="url(#rim)" stroke="#fff1a0" stroke-width="3"/>
+<circle cx="51" cy="56" r="32" fill="url(#coin)" stroke="#bd6500" stroke-width="3"/>
+<circle cx="51" cy="56" r="27" fill="none" stroke="#fff0a0" stroke-width="2" opacity=".8"/>
+<path d="m51 35 6.4 13 14.3 2.1-10.3 10 2.4 14.2L51 67.6 38.2 74.3l2.4-14.2-10.3-10 14.3-2.1Z" fill="#fff3a0" stroke="#e68a00" stroke-width="2.4" stroke-linejoin="round"/>
+<g stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="m91 25 3-8m9 13 7-5m-6 16 9 1"/></g>
+<path d="M75 68 111 94 96 98 99 119 89 123 79 103 68 113Z" fill="#064ca8" opacity=".35" transform="translate(2 2)"/>
+<path d="M72 65 108 91 93 95 96 116 86 120 76 100 65 110Z" fill="url(#cursor)" stroke="#0751c5" stroke-width="4" stroke-linejoin="round"/>
+<path d="m72 65 5 35 8-8 9 18-4-20 13-3Z" fill="#fff" opacity=".5"/>
+</svg>
