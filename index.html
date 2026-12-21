@@ -127,6 +127,10 @@ button,a,input{font-family:inherit;-webkit-tap-highlight-color:transparent}
 .choice-icon img{display:block;width:100%;height:100%;object-fit:cover;border:0}
 .choice-icon svg{display:none}
 .choice-title{display:block;flex:1 1 auto;min-width:0;font-size:clamp(15px,4.3vw,18px);font-weight:800;line-height:1.75;color:#fff}
+/* Keep the Rubika chat service title on one line without shrinking its text. */
+.choice[data-page="chat"]{gap:8px;padding:8px 10px}
+.choice[data-page="chat"] .choice-icon{width:56px;height:56px;flex:0 0 56px;border-radius:18px}
+.choice[data-page="chat"] .choice-title{white-space:nowrap}
 
 /* tools */
 .user-tools{order:2;width:100%}
