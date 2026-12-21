@@ -73,13 +73,8 @@ button,a,input{font-family:inherit;-webkit-tap-highlight-color:transparent}
 .home-inner{width:min(100%,560px);margin:0 auto;display:flex;flex-direction:column;gap:18px}
 
 /* brand */
-.brand{order:0;display:flex;align-items:center;justify-content:center;gap:14px;margin:4px 0 2px;text-align:right}
-.brand-mark{display:grid;place-items:center;width:58px;height:58px;flex:0 0 58px;border-radius:19px;
-  background:linear-gradient(145deg,#ffd877,var(--gold-2));color:var(--on-gold);
-  box-shadow:0 0 0 6px rgba(255,197,74,.10),0 10px 30px rgba(255,166,43,.32);animation:mmHalo 5.5s ease-in-out infinite}
-.brand-mark svg{width:34px;height:34px;stroke:currentColor;fill:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
-@keyframes mmHalo{0%,100%{box-shadow:0 0 0 6px rgba(255,197,74,.10),0 10px 30px rgba(255,166,43,.30)}50%{box-shadow:0 0 0 12px rgba(255,197,74,.035),0 10px 42px rgba(255,166,43,.48)}}
-.brand h1{margin:0;font-size:clamp(23px,6.4vw,34px);font-weight:900;line-height:1.5;color:#fff;text-shadow:0 2px 28px rgba(58,168,255,.5)}
+.brand{order:0;display:flex;align-items:center;justify-content:center;width:100%;margin:4px 0 2px;text-align:center}
+.brand h1{margin:0;width:100%;font-size:clamp(23px,6.4vw,34px);font-weight:900;line-height:1.5;color:#fff;text-align:center;text-shadow:0 2px 28px rgba(58,168,255,.5)}
 
 /* search */
 .site-search{order:0;position:relative;width:100%;z-index:30;direction:rtl}
@@ -188,8 +183,6 @@ button,a,input{font-family:inherit;-webkit-tap-highlight-color:transparent}
   #home{padding:52px 32px 40px}
   .home-inner{width:min(100%,1060px);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:stretch}
   .brand{grid-column:1/-1;grid-row:1;margin-bottom:0}
-  .brand-mark{width:66px;height:66px;flex-basis:66px;border-radius:22px}
-  .brand-mark svg{width:39px;height:39px}
   .brand h1{font-size:40px}
   .site-search{grid-column:4/10;grid-row:2}
   .choices{grid-column:1/-1;grid-row:3;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
@@ -281,7 +274,6 @@ button,a,input{font-family:inherit;-webkit-tap-highlight-color:transparent}
   <main id="home">
     <div class="home-inner">
       <header class="brand">
-        <div class="brand-mark"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 5 54 14v16c0 14-9 23-22 29C19 53 10 44 10 30V14L32 5Z"/><path d="m21 32 8 8 15-17"/></svg></div>
         <h1>پنل خدمات اتحادیه MM</h1>
       </header>
       <section class="site-search" role="search" aria-label="جستجوی خدمات و ابزارها">
